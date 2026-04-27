@@ -1,0 +1,14 @@
+static website using s3 bucket
+- create a bucket with block access disabled
+- permissions
+- edit policy
+- new tab -> aws policy generator
+- type of policy -> s3 buck policy
+- principal -> *
+- all actions -> get object
+- arn copy paste and /* at last
+- add statement
+- generate policy and copy paste
+- bucket -> properties
+- in the end, static webs hosting -> edit -> index.html -> save changes
+- enable it and copy website endpoint and paste
